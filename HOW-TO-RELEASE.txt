@@ -1,0 +1,17 @@
+Nifty site framework v1.3.63 — automatic llms.txt
+
+What's in this zip (3 files, paths are inside the nifty-site-template repository):
+  framework/manifest.json          version 1.3.62 -> 1.3.63 (file list unchanged)
+  framework/app/llms.txt/route.ts  the file "Update all sites" copies into every site
+  app/llms.txt/route.ts            the same file for the template site itself
+
+1. Put the files into DerekOzen/nifty-site-template, replacing the old ones:
+   GitHub Desktop: open nifty-site-template, Repository > Show in Explorer, copy the
+   "framework" and "app" folders from this zip over it (replace), commit "Framework v1.3.63:
+   automatic llms.txt", Push origin.
+   (Or on github.com: Add file > Upload files, drag the two folders in, commit to main.)
+2. Deploy dashboard 1.37.352 first if you haven't.
+3. When nothing else is running: dashboard > Site Updates > Update all sites (v1.3.63).
+4. Afterwards check Cloudflare > Workers & Pages for builds stuck on Queued or Failed.
+5. Site Updates > llms.txt panel: "Set N sites to automatic" removes saved llms.txt files
+   (e.g. Mi Painting's) so those sites keep themselves current too.
