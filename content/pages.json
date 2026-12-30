@@ -536,12 +536,12 @@
     "seoTitle": "K1 Carpentry | Carpentry Services Sydney",
     "seoDescription": "Timber doors, decks, framing and fit outs across Sydney, by a carpenter with 10+ years on the tools. See our work and request a quote.",
     "layout": "mockup",
-    "headerPartId": null,
+    "headerPartId": "header-2",
     "footerPartId": "footer-1",
     "status": "published",
     "createdAt": "2026-12-30T22:39:24.091Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-30T22:40:18.759Z",
+    "updatedAt": "2026-12-30T22:51:11.444Z",
     "updatedBy": "alper",
     "isHome": true
   }
