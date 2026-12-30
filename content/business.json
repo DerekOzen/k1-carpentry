@@ -1,0 +1,19 @@
+{
+  "name": "K1 Carpentry",
+  "phone": "0403 866 555",
+  "email": "info@k1carpentry.com.au",
+  "url": "https://k1carpentry.com.au",
+  "suburb": "Auburn",
+  "state": "NSW",
+  "postcode": "2144",
+  "country": "AU",
+  "areaServed": "Sydney",
+  "areaServed2": "Auburn",
+  "areaServed3": "Parramatta",
+  "openingHours": "Mo-Sa 06:30-18:30",
+  "logo": "/uploads/k1-carpentry-and-construction-logo.webp",
+  "image": "/uploads/k1-carpentry-and-construction-logo.webp",
+  "facebook": "https://www.facebook.com/K1Carpentry",
+  "instagram": "https://www.instagram.com/k1carpentry",
+  "priceRange": "$$"
+}
