@@ -1,10 +1,10 @@
 {
-  "name": "Your Business",
-  "tagline": "Quality you can trust",
-  "phone": "",
-  "email": "",
-  "areas": "",
-  "hoursWeek": "Mon–Fri 9am–5pm",
-  "hoursSat": "Closed",
-  "siteUrl": ""
+  "name": "K1 Carpentry",
+  "tagline": "Carpentry in Sydney, done properly",
+  "phone": "0403 866 555",
+  "email": "info@k1carpentry.com.au",
+  "areas": "Auburn and Sydney suburbs up to 35 km",
+  "hoursWeek": "Mon to Fri 6:30am to 6:30pm",
+  "hoursSat": "6:30am to 6:30pm",
+  "siteUrl": "https://k1carpentry.com.au"
 }
