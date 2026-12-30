@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "pg-1",
+    "path": "/door-installation",
+    "type": "service",
+    "title": "Door Installation Sydney | K1 Carpentry",
+    "seoTitle": "Door Installation Sydney | K1 Carpentry",
+    "seoDescription": "Front and internal doors hung by a carpenter with 10+ years on the tools. Frames, hinges and handles included. Free price from photos.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-30T22:35:37.480Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-30T22:35:37.480Z",
+    "updatedBy": "alper"
+  }
+]
