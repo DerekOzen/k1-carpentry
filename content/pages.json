@@ -526,5 +526,21 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-30T22:38:47.170Z",
     "updatedBy": "alper"
+  },
+  {
+    "id": "pg-34",
+    "path": "/k1-carpentry-carpentry-services-sydney",
+    "type": "page",
+    "title": "K1 Carpentry | Carpentry Services Sydney",
+    "seoTitle": "K1 Carpentry | Carpentry Services Sydney",
+    "seoDescription": "Timber doors, decks, framing and fit outs across Sydney, by a carpenter with 10+ years on the tools. See our work and request a quote.",
+    "layout": "mockup",
+    "headerPartId": null,
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-30T22:39:24.091Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-30T22:39:24.091Z",
+    "updatedBy": "alper"
   }
 ]
