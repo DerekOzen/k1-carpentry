@@ -412,8 +412,9 @@
     "status": "published",
     "createdAt": "2026-12-30T22:37:27.562Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-30T22:43:28.446Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-30T22:50:39.037Z",
+    "updatedBy": "alper",
+    "noindex": true
   },
   {
     "id": "pg-27",
