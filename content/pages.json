@@ -529,7 +529,7 @@
   },
   {
     "id": "pg-34",
-    "path": "/k1-carpentry-carpentry-services-sydney",
+    "path": "/",
     "type": "page",
     "title": "K1 Carpentry | Carpentry Services Sydney",
     "seoTitle": "K1 Carpentry | Carpentry Services Sydney",
@@ -537,10 +537,11 @@
     "layout": "mockup",
     "headerPartId": null,
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-30T22:39:24.091Z",
     "createdBy": "alper",
-    "updatedAt": "2026-12-30T22:39:24.091Z",
-    "updatedBy": "alper"
+    "updatedAt": "2026-12-30T22:40:18.759Z",
+    "updatedBy": "alper",
+    "isHome": true
   }
 ]
