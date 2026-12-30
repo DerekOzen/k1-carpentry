@@ -38,6 +38,13 @@ export async function onRequest(context) {
     });
   }
 
+  // 1) Send the Cloudflare *.pages.dev duplicate address to the live domain (301).
+  if (url.hostname.endsWith(".pages.dev")) {
+    url.protocol = "https:";
+    url.hostname = "k1carpentry.com.au";
+    return Response.redirect(url.toString(), 301);
+  }
+
   let res = await next();
 
   // 0) Is this a stored copy of a page the current build no longer has? (see the notes above)
