@@ -494,5 +494,37 @@
     "createdBy": "alper",
     "updatedAt": "2026-12-30T22:38:12.420Z",
     "updatedBy": "alper"
+  },
+  {
+    "id": "pg-32",
+    "path": "/what-are-the-common-causes-of-deck-warping",
+    "type": "post",
+    "title": "What Are the Common Causes of Deck Warping?",
+    "seoTitle": "What Are the Common Causes of Deck Warping?",
+    "seoDescription": "Warped decking is mostly caused by water under the boards. See the five common causes, how to check yours, and when to replace a board.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-30T22:38:47.170Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-30T22:38:47.170Z",
+    "updatedBy": "alper"
+  },
+  {
+    "id": "pg-33",
+    "path": "/which-timber-types-best-suit-highly-durable-wall-framing",
+    "type": "post",
+    "title": "Which Timber Is Best for Wall Framing? MGP and H2F",
+    "seoTitle": "Which Timber Is Best for Wall Framing? MGP and H2F",
+    "seoDescription": "Timber for wall framing explained: MGP10, MGP12, LVL, H2F and H3, which one goes where, and what ruins a good frame before the roof is on.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-30T22:38:47.170Z",
+    "createdBy": "alper",
+    "updatedAt": "2026-12-30T22:38:47.170Z",
+    "updatedBy": "alper"
   }
 ]
