@@ -1,0 +1,1598 @@
+[
+  {
+    "from": "/category/blog",
+    "to": "/blogs",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/category/blog"
+  },
+  {
+    "from": "/category/coding",
+    "to": "/blogs",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/category/coding"
+  },
+  {
+    "from": "/category/photography",
+    "to": "/blogs",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/category/photography"
+  },
+  {
+    "from": "/category/social-marketing",
+    "to": "/blogs",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/category/social-marketing"
+  },
+  {
+    "from": "/category/uncategorised",
+    "to": "/blogs",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/category/uncategorised"
+  },
+  {
+    "from": "/category/uncategorized",
+    "to": "/blogs",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/category/uncategorized"
+  },
+  {
+    "from": "/category/wordpress",
+    "to": "/blogs",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/category/wordpress"
+  },
+  {
+    "from": "/maintenance-page",
+    "to": "/",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/maintenance-page"
+  },
+  {
+    "from": "/pages/contact",
+    "to": "/contact",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/pages/contact"
+  },
+  {
+    "from": "/suburbs/carpenter-abbotsbury",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-abbotsbury"
+  },
+  {
+    "from": "/suburbs/carpenter-acacia-gardens",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-acacia-gardens"
+  },
+  {
+    "from": "/suburbs/carpenter-annandale",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-annandale"
+  },
+  {
+    "from": "/suburbs/carpenter-arndell-park",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-arndell-park"
+  },
+  {
+    "from": "/suburbs/carpenter-artarmon",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-artarmon"
+  },
+  {
+    "from": "/suburbs/carpenter-ashfield",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-ashfield"
+  },
+  {
+    "from": "/suburbs/carpenter-austral",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-austral"
+  },
+  {
+    "from": "/suburbs/carpenter-avalon-beach",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-avalon-beach"
+  },
+  {
+    "from": "/suburbs/carpenter-balgowlah",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-balgowlah"
+  },
+  {
+    "from": "/suburbs/carpenter-balmain",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-balmain"
+  },
+  {
+    "from": "/suburbs/carpenter-bardia",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-bardia"
+  },
+  {
+    "from": "/suburbs/carpenter-beacon-hill",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-beacon-hill"
+  },
+  {
+    "from": "/suburbs/carpenter-belrose",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-belrose"
+  },
+  {
+    "from": "/suburbs/carpenter-berala",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-berala"
+  },
+  {
+    "from": "/suburbs/carpenter-bilgola-plateau",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-bilgola-plateau"
+  },
+  {
+    "from": "/suburbs/carpenter-bondi-beach",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-bondi-beach"
+  },
+  {
+    "from": "/suburbs/carpenter-bondi",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-bondi"
+  },
+  {
+    "from": "/suburbs/carpenter-bow-bowing",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-bow-bowing"
+  },
+  {
+    "from": "/suburbs/carpenter-bronte",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-bronte"
+  },
+  {
+    "from": "/suburbs/carpenter-brookvale",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-brookvale"
+  },
+  {
+    "from": "/suburbs/carpenter-burwood",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-burwood"
+  },
+  {
+    "from": "/suburbs/carpenter-cabramatta",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-cabramatta"
+  },
+  {
+    "from": "/suburbs/carpenter-cammeray",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-cammeray"
+  },
+  {
+    "from": "/suburbs/carpenter-canley-heights",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-canley-heights"
+  },
+  {
+    "from": "/suburbs/carpenter-canley-vale",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-canley-vale"
+  },
+  {
+    "from": "/suburbs/carpenter-carlingford",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-carlingford"
+  },
+  {
+    "from": "/suburbs/carpenter-carnes-hill",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-carnes-hill"
+  },
+  {
+    "from": "/suburbs/carpenter-carramar",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-carramar"
+  },
+  {
+    "from": "/suburbs/carpenter-casula",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-casula"
+  },
+  {
+    "from": "/suburbs/carpenter-cecil-hills",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-cecil-hills"
+  },
+  {
+    "from": "/suburbs/carpenter-chatswood",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-chatswood"
+  },
+  {
+    "from": "/suburbs/carpenter-clovelly",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-clovelly"
+  },
+  {
+    "from": "/suburbs/carpenter-clyde",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-clyde"
+  },
+  {
+    "from": "/suburbs/carpenter-colebee",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-colebee"
+  },
+  {
+    "from": "/suburbs/carpenter-collaroy",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-collaroy"
+  },
+  {
+    "from": "/suburbs/carpenter-constitution-hill",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-constitution-hill"
+  },
+  {
+    "from": "/suburbs/carpenter-coogee",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-coogee"
+  },
+  {
+    "from": "/suburbs/carpenter-crows-nest",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-crows-nest"
+  },
+  {
+    "from": "/suburbs/carpenter-croydon",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-croydon"
+  },
+  {
+    "from": "/suburbs/carpenter-curl-curl",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-curl-curl"
+  },
+  {
+    "from": "/suburbs/carpenter-dean-park",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-dean-park"
+  },
+  {
+    "from": "/suburbs/carpenter-dee-why",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-dee-why"
+  },
+  {
+    "from": "/suburbs/carpenter-denham-court",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-denham-court"
+  },
+  {
+    "from": "/suburbs/carpenter-dharruk",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-dharruk"
+  },
+  {
+    "from": "/suburbs/carpenter-doonside",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-doonside"
+  },
+  {
+    "from": "/suburbs/carpenter-eagle-vale",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-eagle-vale"
+  },
+  {
+    "from": "/suburbs/carpenter-east-ryde",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-east-ryde"
+  },
+  {
+    "from": "/suburbs/carpenter-eastern-creek",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-eastern-creek"
+  },
+  {
+    "from": "/suburbs/carpenter-eastwood",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-eastwood"
+  },
+  {
+    "from": "/suburbs/carpenter-edensor-park",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-edensor-park"
+  },
+  {
+    "from": "/suburbs/carpenter-edmondson-park",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-edmondson-park"
+  },
+  {
+    "from": "/suburbs/carpenter-elanora-heights",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-elanora-heights"
+  },
+  {
+    "from": "/suburbs/carpenter-enfield",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-enfield"
+  },
+  {
+    "from": "/suburbs/carpenter-epping",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-epping"
+  },
+  {
+    "from": "/suburbs/carpenter-ermington",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-ermington"
+  },
+  {
+    "from": "/suburbs/carpenter-fairlight",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-fairlight"
+  },
+  {
+    "from": "/suburbs/carpenter-forestville",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-forestville"
+  },
+  {
+    "from": "/suburbs/carpenter-frenchs-forest",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-frenchs-forest"
+  },
+  {
+    "from": "/suburbs/carpenter-freshwater",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-freshwater"
+  },
+  {
+    "from": "/suburbs/carpenter-girraween",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-girraween"
+  },
+  {
+    "from": "/suburbs/carpenter-glendenning",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-glendenning"
+  },
+  {
+    "from": "/suburbs/carpenter-glenfield",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-glenfield"
+  },
+  {
+    "from": "/suburbs/carpenter-glenwood",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-glenwood"
+  },
+  {
+    "from": "/suburbs/carpenter-granville",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-granville"
+  },
+  {
+    "from": "/suburbs/carpenter-guildford",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-guildford"
+  },
+  {
+    "from": "/suburbs/carpenter-haberfield",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-haberfield"
+  },
+  {
+    "from": "/suburbs/carpenter-harris-park",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-harris-park"
+  },
+  {
+    "from": "/suburbs/carpenter-hassall-grove",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-hassall-grove"
+  },
+  {
+    "from": "/suburbs/carpenter-hebersham",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-hebersham"
+  },
+  {
+    "from": "/suburbs/carpenter-hinchinbrook",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-hinchinbrook"
+  },
+  {
+    "from": "/suburbs/carpenter-holsworthy",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-holsworthy"
+  },
+  {
+    "from": "/suburbs/carpenter-horsley-park",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-horsley-park"
+  },
+  {
+    "from": "/suburbs/carpenter-huntingwood",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-huntingwood"
+  },
+  {
+    "from": "/suburbs/carpenter-ingleburn",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-ingleburn"
+  },
+  {
+    "from": "/suburbs/carpenter-kellyville-ridge",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-kellyville-ridge"
+  },
+  {
+    "from": "/suburbs/carpenter-kings-langley",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-kings-langley"
+  },
+  {
+    "from": "/suburbs/carpenter-kings-park",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-kings-park"
+  },
+  {
+    "from": "/suburbs/carpenter-lalor-park",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-lalor-park"
+  },
+  {
+    "from": "/suburbs/carpenter-leichhardt",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-leichhardt"
+  },
+  {
+    "from": "/suburbs/carpenter-leppington",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-leppington"
+  },
+  {
+    "from": "/suburbs/carpenter-leumeah",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-leumeah"
+  },
+  {
+    "from": "/suburbs/carpenter-lewisham",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-lewisham"
+  },
+  {
+    "from": "/suburbs/carpenter-lidcombe",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-lidcombe"
+  },
+  {
+    "from": "/suburbs/carpenter-lilyfield",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-lilyfield"
+  },
+  {
+    "from": "/suburbs/carpenter-little-bay",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-little-bay"
+  },
+  {
+    "from": "/suburbs/carpenter-liverpool",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-liverpool"
+  },
+  {
+    "from": "/suburbs/carpenter-lurnea",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-lurnea"
+  },
+  {
+    "from": "/suburbs/carpenter-macquarie-fields",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-macquarie-fields"
+  },
+  {
+    "from": "/suburbs/carpenter-macquarie-park",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-macquarie-park"
+  },
+  {
+    "from": "/suburbs/carpenter-malabar",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-malabar"
+  },
+  {
+    "from": "/suburbs/carpenter-manly",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-manly"
+  },
+  {
+    "from": "/suburbs/carpenter-maroubra",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-maroubra"
+  },
+  {
+    "from": "/suburbs/carpenter-marrickville",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-marrickville"
+  },
+  {
+    "from": "/suburbs/carpenter-marsden-park",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-marsden-park"
+  },
+  {
+    "from": "/suburbs/carpenter-matraville",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-matraville"
+  },
+  {
+    "from": "/suburbs/carpenter-mays-hill",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-mays-hill"
+  },
+  {
+    "from": "/suburbs/carpenter-mcmahons-point",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-mcmahons-point"
+  },
+  {
+    "from": "/suburbs/carpenter-meadowbank",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-meadowbank"
+  },
+  {
+    "from": "/suburbs/carpenter-merrylands",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-merrylands"
+  },
+  {
+    "from": "/suburbs/carpenter-middleton-grange",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-middleton-grange"
+  },
+  {
+    "from": "/suburbs/carpenter-milsons-point",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-milsons-point"
+  },
+  {
+    "from": "/suburbs/carpenter-minchinbury",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-minchinbury"
+  },
+  {
+    "from": "/suburbs/carpenter-minto",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-minto"
+  },
+  {
+    "from": "/suburbs/carpenter-mona-vale",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-mona-vale"
+  },
+  {
+    "from": "/suburbs/carpenter-moorebank",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-moorebank"
+  },
+  {
+    "from": "/suburbs/carpenter-mosman",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-mosman"
+  },
+  {
+    "from": "/suburbs/carpenter-mount-druitt",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-mount-druitt"
+  },
+  {
+    "from": "/suburbs/carpenter-mount-pritchard",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-mount-pritchard"
+  },
+  {
+    "from": "/suburbs/carpenter-naremburn",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-naremburn"
+  },
+  {
+    "from": "/suburbs/carpenter-narrabeen",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-narrabeen"
+  },
+  {
+    "from": "/suburbs/carpenter-neutral-bay",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-neutral-bay"
+  },
+  {
+    "from": "/suburbs/carpenter-newtown",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-newtown"
+  },
+  {
+    "from": "/suburbs/carpenter-north-sydney",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-north-sydney"
+  },
+  {
+    "from": "/suburbs/carpenter-parramatta",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-parramatta"
+  },
+  {
+    "from": "/suburbs/carpenter-pendle-hill",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-pendle-hill"
+  },
+  {
+    "from": "/suburbs/carpenter-plumpton",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-plumpton"
+  },
+  {
+    "from": "/suburbs/carpenter-port-botany",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-port-botany"
+  },
+  {
+    "from": "/suburbs/carpenter-prestons",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-prestons"
+  },
+  {
+    "from": "/suburbs/carpenter-putney",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-putney"
+  },
+  {
+    "from": "/suburbs/carpenter-quakers-hill",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-quakers-hill"
+  },
+  {
+    "from": "/suburbs/carpenter-randwick",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-randwick"
+  },
+  {
+    "from": "/suburbs/carpenter-riverstone",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-riverstone"
+  },
+  {
+    "from": "/suburbs/carpenter-rosemeadow",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-rosemeadow"
+  },
+  {
+    "from": "/suburbs/carpenter-rozelle",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-rozelle"
+  },
+  {
+    "from": "/suburbs/carpenter-rydalmere",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-rydalmere"
+  },
+  {
+    "from": "/suburbs/carpenter-ryde",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-ryde"
+  },
+  {
+    "from": "/suburbs/carpenter-seven-hills",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-seven-hills"
+  },
+  {
+    "from": "/suburbs/carpenter-silverwater",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-silverwater"
+  },
+  {
+    "from": "/suburbs/carpenter-st-helens-park",
+    "to": "/suburbs/carpenter-campbelltown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-st-helens-park"
+  },
+  {
+    "from": "/suburbs/carpenter-st-johns-park",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-st-johns-park"
+  },
+  {
+    "from": "/suburbs/carpenter-st-peters",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-st-peters"
+  },
+  {
+    "from": "/suburbs/carpenter-stanhope-gardens",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-stanhope-gardens"
+  },
+  {
+    "from": "/suburbs/carpenter-stanmore",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-stanmore"
+  },
+  {
+    "from": "/suburbs/carpenter-summer-hill",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-summer-hill"
+  },
+  {
+    "from": "/suburbs/carpenter-sydenham",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-sydenham"
+  },
+  {
+    "from": "/suburbs/carpenter-tempe",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-tempe"
+  },
+  {
+    "from": "/suburbs/carpenter-terrey-hills",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-terrey-hills"
+  },
+  {
+    "from": "/suburbs/carpenter-toongabbie",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-toongabbie"
+  },
+  {
+    "from": "/suburbs/carpenter-vaucluse",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-vaucluse"
+  },
+  {
+    "from": "/suburbs/carpenter-villawood",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-villawood"
+  },
+  {
+    "from": "/suburbs/carpenter-warriewood",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-warriewood"
+  },
+  {
+    "from": "/suburbs/carpenter-warwick-farm",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-warwick-farm"
+  },
+  {
+    "from": "/suburbs/carpenter-waverley",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-waverley"
+  },
+  {
+    "from": "/suburbs/carpenter-wentworth-point",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-wentworth-point"
+  },
+  {
+    "from": "/suburbs/carpenter-wentworthville",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-wentworthville"
+  },
+  {
+    "from": "/suburbs/carpenter-west-ryde",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-west-ryde"
+  },
+  {
+    "from": "/suburbs/carpenter-westmead",
+    "to": "/suburbs/carpenter-auburn",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-westmead"
+  },
+  {
+    "from": "/suburbs/carpenter-wetherill-park",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-wetherill-park"
+  },
+  {
+    "from": "/suburbs/carpenter-willmot",
+    "to": "/suburbs/carpenter-blacktown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-willmot"
+  },
+  {
+    "from": "/suburbs/carpenter-willoughby",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-willoughby"
+  },
+  {
+    "from": "/suburbs/carpenter-wollstonecraft",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-wollstonecraft"
+  },
+  {
+    "from": "/suburbs/carpenter-woollahra",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-woollahra"
+  },
+  {
+    "from": "/suburbs/carpenter-yennora",
+    "to": "/suburbs/carpenter-bankstown",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/carpenter-yennora"
+  },
+  {
+    "from": "/suburbs/pergolas-abbotsbury",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-abbotsbury"
+  },
+  {
+    "from": "/suburbs/pergolas-allambie-heights",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-allambie-heights"
+  },
+  {
+    "from": "/suburbs/pergolas-artarmon",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-artarmon"
+  },
+  {
+    "from": "/suburbs/pergolas-auburn",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-auburn"
+  },
+  {
+    "from": "/suburbs/pergolas-balgowlah",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-balgowlah"
+  },
+  {
+    "from": "/suburbs/pergolas-belrose",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-belrose"
+  },
+  {
+    "from": "/suburbs/pergolas-blacktown",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-blacktown"
+  },
+  {
+    "from": "/suburbs/pergolas-bondi-beach",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-bondi-beach"
+  },
+  {
+    "from": "/suburbs/pergolas-burwood",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-burwood"
+  },
+  {
+    "from": "/suburbs/pergolas-cabramatta",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-cabramatta"
+  },
+  {
+    "from": "/suburbs/pergolas-campbelltown",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-campbelltown"
+  },
+  {
+    "from": "/suburbs/pergolas-casula",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-casula"
+  },
+  {
+    "from": "/suburbs/pergolas-chipping-norton",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-chipping-norton"
+  },
+  {
+    "from": "/suburbs/pergolas-coogee",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-coogee"
+  },
+  {
+    "from": "/suburbs/pergolas-dee-why",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-dee-why"
+  },
+  {
+    "from": "/suburbs/pergolas-denistone",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-denistone"
+  },
+  {
+    "from": "/suburbs/pergolas-double-bay",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-double-bay"
+  },
+  {
+    "from": "/suburbs/pergolas-edensor-park",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-edensor-park"
+  },
+  {
+    "from": "/suburbs/pergolas-edmondson-park",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-edmondson-park"
+  },
+  {
+    "from": "/suburbs/pergolas-eschol-park",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-eschol-park"
+  },
+  {
+    "from": "/suburbs/pergolas-fairfield",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-fairfield"
+  },
+  {
+    "from": "/suburbs/pergolas-green-valley",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-green-valley"
+  },
+  {
+    "from": "/suburbs/pergolas-greystanes",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-greystanes"
+  },
+  {
+    "from": "/suburbs/pergolas-guildford",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-guildford"
+  },
+  {
+    "from": "/suburbs/pergolas-hoxton-park",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-hoxton-park"
+  },
+  {
+    "from": "/suburbs/pergolas-ingleburn",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-ingleburn"
+  },
+  {
+    "from": "/suburbs/pergolas-kellyville-ridge",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-kellyville-ridge"
+  },
+  {
+    "from": "/suburbs/pergolas-lalor-park",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-lalor-park"
+  },
+  {
+    "from": "/suburbs/pergolas-lansvale",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-lansvale"
+  },
+  {
+    "from": "/suburbs/pergolas-leppington",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-leppington"
+  },
+  {
+    "from": "/suburbs/pergolas-leumeah",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-leumeah"
+  },
+  {
+    "from": "/suburbs/pergolas-lidcombe",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-lidcombe"
+  },
+  {
+    "from": "/suburbs/pergolas-liverpool",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-liverpool"
+  },
+  {
+    "from": "/suburbs/pergolas-marrickville",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-marrickville"
+  },
+  {
+    "from": "/suburbs/pergolas-marsden-park",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-marsden-park"
+  },
+  {
+    "from": "/suburbs/pergolas-middleton-grange",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-middleton-grange"
+  },
+  {
+    "from": "/suburbs/pergolas-minchinbury",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-minchinbury"
+  },
+  {
+    "from": "/suburbs/pergolas-minto",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-minto"
+  },
+  {
+    "from": "/suburbs/pergolas-moorebank",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-moorebank"
+  },
+  {
+    "from": "/suburbs/pergolas-mount-druitt",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-mount-druitt"
+  },
+  {
+    "from": "/suburbs/pergolas-newtown",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-newtown"
+  },
+  {
+    "from": "/suburbs/pergolas-parramatta",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-parramatta"
+  },
+  {
+    "from": "/suburbs/pergolas-pemulwuy",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-pemulwuy"
+  },
+  {
+    "from": "/suburbs/pergolas-pendle-hill",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-pendle-hill"
+  },
+  {
+    "from": "/suburbs/pergolas-plumpton",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-plumpton"
+  },
+  {
+    "from": "/suburbs/pergolas-port-botany",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-port-botany"
+  },
+  {
+    "from": "/suburbs/pergolas-prestons",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-prestons"
+  },
+  {
+    "from": "/suburbs/pergolas-putney",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-putney"
+  },
+  {
+    "from": "/suburbs/pergolas-quakers-hill",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-quakers-hill"
+  },
+  {
+    "from": "/suburbs/pergolas-raby",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-raby"
+  },
+  {
+    "from": "/suburbs/pergolas-regents-park",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-regents-park"
+  },
+  {
+    "from": "/suburbs/pergolas-riverstone",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-riverstone"
+  },
+  {
+    "from": "/suburbs/pergolas-rydalmere",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-rydalmere"
+  },
+  {
+    "from": "/suburbs/pergolas-seven-hills",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-seven-hills"
+  },
+  {
+    "from": "/suburbs/pergolas-silverwater",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-silverwater"
+  },
+  {
+    "from": "/suburbs/pergolas-summer-hill",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-summer-hill"
+  },
+  {
+    "from": "/suburbs/pergolas-sydney-olympic-park",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-sydney-olympic-park"
+  },
+  {
+    "from": "/suburbs/pergolas-terrey-hills",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-terrey-hills"
+  },
+  {
+    "from": "/suburbs/pergolas-toongabbie",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-toongabbie"
+  },
+  {
+    "from": "/suburbs/pergolas-wattle-grove",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-wattle-grove"
+  },
+  {
+    "from": "/suburbs/pergolas-wentworth-point",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-wentworth-point"
+  },
+  {
+    "from": "/suburbs/pergolas-wetherill-park",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-wetherill-park"
+  },
+  {
+    "from": "/suburbs/pergolas-willoughby",
+    "to": "/pergolas-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs/pergolas-willoughby"
+  },
+  {
+    "from": "/tag/deck-warping",
+    "to": "/what-are-the-common-causes-of-deck-warping",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/tag/deck-warping"
+  },
+  {
+    "from": "/tag/timber-wall-framing",
+    "to": "/which-timber-types-best-suit-highly-durable-wall-framing",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/tag/timber-wall-framing"
+  },
+  {
+    "from": "/suburbs",
+    "to": "/suburbs/carpenter-sydney",
+    "code": 301,
+    "at": "2026-12-30T22:56:23.595Z",
+    "fromRaw": "/suburbs"
+  }
+]
